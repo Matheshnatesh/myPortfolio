@@ -1,0 +1,67 @@
+/* src/sections/About.module.css */
+/* src/sections/About.module.css */
+.about {
+  background-color: var(--color-card-bg); /* Use the card color for contrast */
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  position: relative;
+  display: inline-block;
+}
+
+.title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 4px;
+  background-color: var(--color-accent);
+  border-radius: 2px;
+}
+
+.aboutContent {
+  max-width: 750px; /* Constrains the width of text for readability */
+  margin: 0 auto;
+}
+
+.aboutContent p {
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.skills {
+    margin-top: 3rem;
+}
+
+.skillsTitle {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.skillsList {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.skillsList li {
+  background-color: var(--color-background);
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  padding: 0.5rem 1.25rem;
+  border-radius: 25px;
+  font-weight: 500;
+  font-size: 1rem;
+}

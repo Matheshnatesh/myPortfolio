@@ -1,0 +1,29 @@
+/* src/components/Footer.module.css */
+.footer {
+  background-color: var(--color-background);
+  color: #a0a0a0;
+  padding: 2rem;
+  text-align: center;
+}
+
+.socialLinks {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.socialLinks a {
+  font-size: 1.8rem;
+  color: white;
+  transition: color 0.2s ease-in-out;
+}
+
+.socialLinks a:hover {
+  color: var(--color-accent);
+  opacity: 1;
+}
+
+.copyright {
+  font-size: 0.9rem;
+}

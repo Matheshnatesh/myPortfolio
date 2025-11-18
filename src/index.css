@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+:root {
+  --font-sans: 'Inter', sans-serif;
+
+  --color-background: #0a0a0a;       /* A deep, near-black */
+  --color-text-primary: #f0f0f0;    /* A soft, off-white for readability */
+  --color-text-secondary: #a0a0a0;  /* A muted gray for subtitles */
+  --color-accent: #04D9FF;          /* The blue accent will pop nicely */
+  --color-border: #2a2a2a;        /* A subtle border for dark mode */
+  --color-card-bg: #111111;       /* A slightly lighter black for cards */
+}
+
+*{
+  box-sizing: border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+}
+
+h1,h2,h3{
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: opacity 0.2s ease-in-out;
+}
+
+a:hover{
+  opacity: 0.8;
+}

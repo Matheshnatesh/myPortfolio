@@ -1,0 +1,10 @@
+/* src/App.module.css */
+.container {
+  /* This creates the spotlight effect */
+  background: radial-gradient(
+    600px circle at var(--mouse-x) var(--mouse-y),
+    rgba(0, 123, 255, 0.15), /* A faint glow of your accent color */
+    transparent 80%
+  );
+  position: relative;
+}
